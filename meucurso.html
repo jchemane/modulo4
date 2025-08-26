@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Estratégias de Capacitação</title>
+
+  <!-- AOS (animações on scroll) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
+
+  <style>
+    :root{
+      --azul:#004080;
+      --azul2:#0066cc;
+      --bg:#f5f8ff;
+      --card:#ffffff;
+    }
+    *{box-sizing:border-box}
+    body{
+      font-family:Arial,Helvetica,sans-serif;
+      margin:0; padding:0; line-height:1.6; background:var(--bg);
+      scroll-behavior:smooth;
+    }
+    header{
+      background:linear-gradient(135deg,var(--azul),var(--azul2));
+      color:#fff; text-align:center; padding:64px 20px;
+    }
+    header h1{margin:0 0 8px}
+    nav{
+      position:sticky; top:0; z-index:1000;
+      background:var(--azul2); padding:12px; text-align:center;
+      backdrop-filter:saturate(120%) blur(6px);
+    }
+    nav a{
+      color:#fff; text-decoration:none; font-weight:700; margin:0 14px;
+      padding:6px 10px; border-radius:8px; transition:.25s;
+    }
+    nav a:hover{background:rgba(255,255,255,.15)}
+    section{max-width:1000px; margin:auto; padding:56px 20px}
+    h2{
+      color:var(--azul); margin:0 0 16px; display:inline-block;
+      border-bottom:2px solid var(--azul); padding-bottom:6px;
+    }
+    .card{
+      background:var(--card); border-radius:14px; padding:22px;
+      box-shadow:0 8px 24px rgba(0,0,0,.08);
+      transition:transform .25s;
+    }
+    .card:hover{transform:translateY(-6px)}
+    .grid{
+      display:grid; gap:20px;
+      grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    }
+    .icon{
+      width:72px; height:72px; object-fit:contain; margin-bottom:12px;
+      filter: drop-shadow(0 2px 6px rgba(0,0,0,.15));
+    }
+    .mini{
+      display:flex; align-items:center; gap:12px; margin:10px 0 0;
+      font-size:.95rem; color:#333;
+    }
+    footer{
+      text-align:center; background:var(--azul); color:#fff; padding:18px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Cabeçalho -->
+  <header data-aos="zoom-in">
+    <h1>]Criação de Pagina Web Simples (Single Page)</h1>
+    <p>Modulo IV-Estratégias de Capacitação de Docentes para Inovação Educacional</p>
+  </header>
+
+  <!-- Menu -->
+  <nav>
+    <a href="#estrategia">Estratégia</a>
+    <a href="#modalidade">Modalidade</a>
+    <a href="#modelo">Modelo</a>
+    <a href="#metodologias activas">Metodologias Activas</a>
+    <a href="#recursos">Recursos</a>
+    <a href="#justificativa">Justificativa</a>
+    
+  </nav>
+
+  <!-- Estratégia -->
+  <section id="estrategia">
+    <div class="card" data-aos="fade-right">
+      <h2>Estratégia de Capacitação</h2>
+      <p>
+        A estratégia baseia-se na <strong>aprendizagem orientada (hands-on)</strong>,
+        onde o estudante aprende praticando, com foco em exercícios de codificação
+        e resolução de problemas do dia a dia.
+      </p>
+      <p>O curso será estruturado para garantir que, ao final, cada participante seja capaz de:
+<p>I.	Compreender a estrutura básica de um documento HTML.</p>
+<p>II.	Criar páginas responsivas e bem estruturadas.</p>
+<p>III.	Aplicar boas práticas de organização de código e semântica.</p>
+<p>IV.	Publicar uma single page simples em um ambiente gratuito.</p>
+
+</p>
+      <div class="mini">
+        <img class="icon" alt="Ícone curso de curta duração" src="https://img.icons8.com/color/96/stopwatch.png">
+        <span><strong>Curta duração:</strong> objetivos claros, prática intensa e resultados rápidos.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modalidade -->
+  <section id="modalidade">
+    <div class="card" data-aos="fade-up">
+      <h2>Modalidade</h2>
+      <p>
+        <strong>Presencial</strong> — Sessões práticas de criação de código com acompanhamento
+        próximo do instrutor, diretamente na sala de aula.
+      </p>
+      <div class="mini">
+        <img class="icon" alt="Ícone computador/notebook" src="https://img.icons8.com/ios-filled/100/laptop.png">
+        <span><strong>Ambiente guiado:</strong> prática em computador com feedback imediato.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modelo -->
+  <section id="modelo">
+    <div class="card" data-aos="fade-left">
+      <h2>Modelo</h2>
+      <p>
+        Modelo <strong>construtivista</strong> e <strong>baseado em competências</strong>, utilizando
+        <strong>PBL (Problem-Based Learning)</strong>: o estudante é desafiado por problemas
+        reais e constrói o conhecimento ao resolvê-los. 
+      </p>
+      <p>Estrutura do curso:</p>
+<p>I.	Módulo 1: Introdução ao HTML5 – conceitos e estrutura.</p>
+<p>II.	Módulo 2: Elementos básicos – textos, links, listas e imagens.</p>
+<p>III.	Módulo 3: Estruturas semânticas e boas práticas.</p>
+<p>IV.	Módulo 4: Criação do layout da single page.</p>
+<p>V.	Módulo 5: Publicação.</p>
+</p>
+      
+    </div>
+  </section>
+
+  <!-- Recursos (imagens e ícones solicitados) -->
+
+  <!-- Modelo -->
+  <section id="metodologias activas">
+    <div class="card" data-aos="fade-left">
+      <h2>Metodologias Activas</h2>
+      
+        <p>Adotaremos metodologias que coloquem o aluno como protagonista do aprendizado:</p>
+<p>I.	Aprendizagem Baseada em Problemas (PBL): Cada aula tem um objetivo prático e contribui para a construção da single page final.</p>
+<p>II.	Aprendizagem Mediática e Ferramentas Digitais: O instrutor acompanha os progressos, corrigindo e sugerindo melhorias no código durante as práticas na criação da pagina.</p>
+<p>III.	Gamificação: Pontuação e certificados digitais baseados no desempenho e entrega de tarefas.</p>
+
+      </p>
+      
+    </div>
+  </section>
+
+   
+  <!-- Recursos (imagens e ícones solicitados) -->
+  <section id="recursos">
+    <h2 data-aos="zoom-in">Tecnologias e Ferramentas Associadas</h2>
+    <div class="grid">
+      <div class="card" data-aos="flip-left">
+        <img class="icon" alt="Logo VS Code" src="https://img.icons8.com/color/96/visual-studio-code-2019.png">
+        <h3>Editor: VS Code</h3>
+        <p>Edição rápida, extensões úteis e Live Server para testar sua página.</p>
+      </div>
+
+      <div class="card" data-aos="flip-up">
+        <img class="icon" alt="Logo HTML5" src="https://img.icons8.com/color/96/html-5--v1.png">
+        <h3>HTML5</h3>
+        <p>Estrutura semântica, acessibilidade e boas práticas para bases sólidas.</p>
+      </div>
+
+      <div class="card" data-aos="flip-right">
+        <img class="icon" alt="Ícone Computador" src="https://img.icons8.com/ios-filled/100/laptop.png">
+        <h3>Computador</h3>
+        <p>Configuração simples para praticar: navegador + editor e você já começa.</p>
+      </div>
+
+      <div class="card" data-aos="flip-left">
+        <img class="icon" alt="Logo GitHub" src="https://img.icons8.com/ios-glyphs/90/github.png">
+        <h3>GitHub</h3>
+        <p>Versionamento e portfólio: publique seus projetos e acompanhe sua evolução.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="justificativa">
+    <div class="card" data-aos="fade-left">
+      <h2>Justificativa</h2>
+      
+        <p>O avanço da transformação digital exige que profissionais e estudantes dominem habilidades 
+            básicas de desenvolvimento web. Criar páginas simples, responsivas e funcionais tornou-se 
+            essencial para comunicação, negócios e empregabilidade. Este curso, de curta duração e 
+            altamente prático, proporciona uma entrada acessível e eficaz no universo da programação 
+            front-end, capacitando os participantes a desenvolverem suas próprias páginas HTML e publicá-las online.</p>
+
+    </div>
+  </section>
+  <footer data-aos="zoom-in-up">
+    <p>&copy;  2025, Grupo IV — Todos os direitos reservados</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1100,
+      once: true,
+      offset: 60
+    });
+  </script>
+</body>
+</html>
